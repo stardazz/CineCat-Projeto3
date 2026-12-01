@@ -385,7 +385,9 @@
                     <label for="assento_idassento">Assento</label>
                     <select name="assento_idassento" class="form-control">
                         <?php foreach($daoAssento->read() as $assento) : ?>
-                        <option value="<?= $assento->getId() ?>"><?= $assento->getNumero() ?></option>
+                        <option value="<?= $assento->getId() ?>">
+                            <?= $assento->getNumero() ?> - Fila <?= $assento->getFila() ?>
+                        </option>
                         <?php endforeach ?>
                     </select>
                 </div>

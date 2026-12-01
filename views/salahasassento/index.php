@@ -372,29 +372,35 @@
             
           </div>
             <p>
-              <a href="create.php">Nova Sala e Assento</a>
+                <a href="create.php">Nova Sala e Assento</a>
             </p>
-          
-          <div class="table-responsive small">
-            <table class="table table-hover">
-                <tr>
-                    <th>Sala</th>
-                    <th>Assento</th>
-                    <th>Ações</th>
-                </tr>
-                <?php foreach($dao->read() as $salahassessao) : ?>
-                    <tr>
-                        <td><?= $salahassessao->getSala_id_sala() ?></td>
-                        <td><?= $salahassessao->getAssento_idassento()?></td>
-                          <a title="Excluir" class="link-danger" href="destroy.php?sala_has_assento=<?= $salahasassento->getSala_id_sala() ?>">
-                            <i class="bi bi-person-x"></i>
-                          </a>
-                        </td>
 
+            <div class="table-responsive small">
+                <table class="table table-hover">
+                    <tr>
+                        <th>Sala</th>
+                        <th>Número do assento</th>
+                        <th>Fila</th>
+                        <th>Ações</th>
                     </tr>
-                <?php endforeach ?>
-            </table>
-          </div>
+
+                    <?php foreach($dao->read() as $salahassessao) : ?>
+                      <tr>
+                          <td><?= $salahassessao->getSala_id_sala()->getNome() ?></td>
+                          <td><?= $salahassessao->getAssento_idassento()->getNumero() ?></td>
+                          <td><?= $salahassessao->getAssento_idassento()->getFila() ?></td>
+                          <td>
+                              <a title="Editar" class="link-primary" href="edit.php?sala_id_sala=<?= $salahassessao->getSala_id_sala()->getId() ?>&assento_idassento=<?= $salahassessao->getAssento_idassento()->getId() ?>">
+                                  <i class="bi bi-pencil-square"></i>
+                              </a>
+                              <a title="Excluir" class="link-danger" href="destroy.php?sala_id_sala=<?= $salahassessao->getSala_id_sala()->getId() ?>&assento_idassento=<?= $salahassessao->getAssento_idassento()->getId() ?>">
+                                  <i class="bi bi-person-x"></i>
+                              </a>
+                          </td>
+                      </tr>
+                  <?php endforeach ?>
+                </table>
+            </div>
         </main>
       </div>
     </div>

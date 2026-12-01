@@ -1,19 +1,25 @@
 <?php
     require "../../autoload.php";
 
-    // Instanciar um objeto da classe Sala (bean)
-    $sala = new Sala();
+    // Instanciar um objeto da classe SalaHasAssento (bean)
+    $sala_has_assento = new SalaHasAssento();
 
     // Definir os valores dos atributos a partir dos dados do form
-    $sala->setNome($_POST['nome']);
-    $sala->setCapacidade($_POST['capacidade']);
-    $sala->setId($_POST['id']);
+    $sala = new Sala();
+    $sala->setId($_POST['sala_id_sala']);
 
-    // Instanciar um objeto da classe salaDAO
-    $dao = new SalaDAO();
+    $assento = new Assento();
+    $assento->setId($_POST['assento_idassento']);
 
-    // Invocar o método update da class salaDAO
-    $dao->update($sala);
+    $sala_has_assento->setSala_id_sala($sala);
+    $sala_has_assento->setAssento_idassento($assento);
 
-    // Redirecionar para o index 
-    header('location: index.php');
+    // Instanciar um objeto da classe SalaHasAssentoDAO
+    $dao = new SalaHasAssentoDAO();
+
+    // Invocar o método destroy e create
+    $dao->destroy($_POST['sala_id_antiga'], $_POST['assento_idantigo']);
+    $dao->create($sala_has_assento);
+
+    // Redirecionar para o index
+    header('Location: index.php');
