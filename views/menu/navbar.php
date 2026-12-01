@@ -5,6 +5,7 @@
         class="nav-link d-flex align-items-center gap-2 active"
         aria-current="page"
         href="../ingresso"
+        href="../../css/style.css" rel="stylesheet"
         >
         <svg class="bi" aria-hidden="true">
             <use xlink:href="#house-fill"></use>
@@ -74,30 +75,6 @@
             <use xlink:href="#file-earmark-text"></use>
         </svg>
         Sala e assento
-        </a>
-    </li>
-    <li class="nav-item">
-        <a class="nav-link d-flex align-items-center gap-2" href="#">
-        <svg class="bi" aria-hidden="true">
-            <use xlink:href="#file-earmark-text"></use>
-        </svg>
-        Last quarter
-        </a>
-    </li>
-    <li class="nav-item">
-        <a class="nav-link d-flex align-items-center gap-2" href="#">
-        <svg class="bi" aria-hidden="true">
-            <use xlink:href="#file-earmark-text"></use>
-        </svg>
-        Social engagement
-        </a>
-    </li>
-    <li class="nav-item">
-        <a class="nav-link d-flex align-items-center gap-2" href="#">
-        <svg class="bi" aria-hidden="true">
-            <use xlink:href="#file-earmark-text"></use>
-        </svg>
-        Year-end sale
         </a>
     </li>
     </ul>

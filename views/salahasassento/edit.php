@@ -22,6 +22,7 @@
     <link href="../../css/bootstrap.min.css" rel="stylesheet" />
     <meta name="theme-color" content="#712cf9" />
     <link href="../../css/dashboard.css" rel="stylesheet" />
+     <link href="../../css/style.css" rel="stylesheet" />
 
     <style>
       .bd-placeholder-img {
@@ -154,7 +155,7 @@
 
     <header class="navbar sticky-top bg-dark flex-md-nowrap p-0 shadow" data-bs-theme="dark">
       <a class="navbar-brand col-md-3 col-lg-2 me-0 px-3 fs-6 text-white" href="#">
-        Company name
+        CineCat
       </a>
     </header>
 
@@ -166,7 +167,7 @@
             tabindex="-1" id="sidebarMenu" aria-labelledby="sidebarMenuLabel">
 
             <div class="offcanvas-header">
-              <h5 class="offcanvas-title" id="sidebarMenuLabel">Company name</h5>
+              <h5 class="offcanvas-title" id="sidebarMenuLabel">CineCat</h5>
               <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
                 data-bs-target="#sidebarMenu" aria-label="Close"></button>
             </div>
